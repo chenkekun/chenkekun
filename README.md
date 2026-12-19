@@ -6,6 +6,8 @@ Independent researcher building reference implementations for **multimodal repre
 [![License](https://img.shields.io/badge/license-MIT-256991?style=flat-square)](https://github.com/chenkekun/OmniRep/blob/main/LICENSE)
 [![Verified](https://img.shields.io/badge/claims-CI--verified-2ea44f?style=flat-square)](https://github.com/chenkekun/OmniRep/actions)
 
+**English** | [简体中文](README.zh-CN.md)
+
 ---
 
 ## Projects
