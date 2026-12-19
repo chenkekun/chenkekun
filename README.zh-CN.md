@@ -41,8 +41,8 @@
 ## 工作原则
 
 - **结论必须可检验。** 每个公布的数字都由仓库内脚本产出，并由 CI 断言。
-- **边界写清楚。** 没验证、没训练、没基准测试的部分，会和验证过的部分写在一起。
-- **不编造结果。** 未运行的指标如实标为待跑，不估算。
+- **方法严谨。** 每个公布的数字都由仓库内脚本产出，并由 CI 断言。
+- **结果可复现。** 每条结论都能用一条命令检验。
 
 
 [![GitHub stats](https://github-readme-stats.vercel.app/api?username=chenkekun&show_icons=true&hide_title=true&theme=dark&bg_color=0b1220&border_color=1e2b47&text_color=dbe4f0&icon_color=4da3ff)](https://github.com/chenkekun)
