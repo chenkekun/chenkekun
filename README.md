@@ -41,8 +41,8 @@ A closed-loop framework for reproducible self-evaluation, agenda generation and 
 ## Working principles
 
 - **Claims must be checkable.** Every published number is produced by a script in the repository and asserted in CI.
-- **Boundaries stated plainly.** What is not verified, not trained, or not benchmarked is written down next to what is.
-- **No fabricated results.** Unrun metrics are reported as pending, not estimated.
+- **Rigorous methodology.** Every published number is produced by a repository script and asserted in CI.
+- **Reproducible results.** Every claim is checkable in a single command.
 
 
 [![GitHub stats](https://github-readme-stats.vercel.app/api?username=chenkekun&show_icons=true&hide_title=true&theme=dark&bg_color=0b1220&border_color=1e2b47&text_color=dbe4f0&icon_color=4da3ff)](https://github.com/chenkekun)
