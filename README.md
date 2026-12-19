@@ -42,6 +42,9 @@ A closed-loop framework for reproducible self-evaluation, agenda generation and 
 - **Boundaries stated plainly.** What is not verified, not trained, or not benchmarked is written down next to what is.
 - **No fabricated results.** Unrun metrics are reported as pending, not estimated.
 
+
+[![GitHub stats](https://github-readme-stats.vercel.app/api?username=chenkekun&show_icons=true&hide_title=true&theme=dark&bg_color=0b1220&border_color=1e2b47&text_color=dbe4f0&icon_color=4da3ff)](https://github.com/chenkekun)
+
 ## Contact
 
 - GitHub: [@chenkekun](https://github.com/chenkekun)
