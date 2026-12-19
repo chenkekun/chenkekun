@@ -3,10 +3,19 @@
 独立研究者，做**多模态表征**、**稀疏 MoE 推理服务**与**去中心化设备协同**方向的参考实现。
 
 [![Repositories](https://img.shields.io/badge/repositories-4-256991?style=flat-square)](https://github.com/chenkekun?tab=repositories)
-[![License](https://img.shields.io/badge/license-MIT-256991?style=flat-square)](https://github.com/chenkekun/OmniRep/blob/main/LICENSE)
+[![License](https://img.shields.io/badge/license-Research-256991?style=flat-square)](https://github.com/chenkekun/OmniRep/blob/main/LICENSE)
 [![Verified](https://img.shields.io/badge/claims-CI--verified-2ea44f?style=flat-square)](https://github.com/chenkekun/OmniRep/actions)
 
 [English](README.md) | **简体中文**
+
+---
+
+## 方向
+
+- **多模态表征**——文本、图像、视频、音频、传感器流与控制信号共享同一个离散 token 空间。
+- **稀疏 MoE 推理服务**——调度、前缀缓存、Prefill/Decode 解耦。
+- **去中心化协同**——稳定设备身份、公网感知的存活判断、按速度加权的多路传输。
+- **可复现方法**——每个公布的数字都由仓库内脚本产出并由 CI 断言。
 
 ---
 
@@ -42,11 +51,12 @@
 
 - **结论必须可检验。** 每个公布的数字都由仓库内脚本产出，并由 CI 断言。
 - **结果可复现。** 每条结论都能用一条命令检验。
-
+- **可证伪设计。** 每项技术都是开关，每项收益都有归因，每次退化都能被发现。
 
 [![GitHub stats](https://github-readme-stats.vercel.app/api?username=chenkekun&show_icons=true&hide_title=true&theme=dark&bg_color=0b1220&border_color=1e2b47&text_color=dbe4f0&icon_color=4da3ff)](https://github.com/chenkekun)
 
 ## 联系
 
 - GitHub：[@chenkekun](https://github.com/chenkekun)
+- 网站：[chenkekun.github.io/chenkekun](https://chenkekun.github.io/chenkekun/)
 - 项目：[OmniRep](https://github.com/chenkekun/OmniRep) · [moe-serving-sim](https://github.com/chenkekun/moe-serving-sim) · [multipath-transport](https://github.com/chenkekun/multipath-transport) · [evolve-loop](https://github.com/chenkekun/evolve-loop)
