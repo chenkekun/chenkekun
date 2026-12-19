@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kekun Chen — Research & Engineering</title>
+<meta name="description" content="Independent research: multimodal discrete representation, sparse-MoE serving, decentralized device coordination.">
+<style>
+  :root { --bg:#0b1220; --panel:#111a2e; --line:#1e2b47; --text:#dbe4f0; --dim:#8fa3bf; --accent:#4da3ff; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Microsoft YaHei",sans-serif; }
+  .wrap { max-width: 900px; margin: 0 auto; padding: 56px 24px 80px; }
+  header { display:flex; align-items:center; gap:20px; margin-bottom: 28px; }
+  .avatar { width:72px; height:72px; border-radius:50%; background:linear-gradient(135deg,#1f3a66,#0f1d33); border:1px solid var(--line); display:flex; align-items:center; justify-content:center; font-size:28px; font-weight:700; color:var(--accent); }
+  h1 { margin:0; font-size:28px; letter-spacing:.2px; }
+  .tagline { color:var(--dim); margin-top:4px; }
+  .badges { display:flex; flex-wrap:wrap; gap:8px; margin: 20px 0 34px; }
+  .badge { border:1px solid var(--line); background:var(--panel); color:var(--dim); border-radius:999px; padding:4px 12px; font-size:12px; text-decoration:none; }
+  .badge:hover { border-color:var(--accent); color:var(--text); }
+  h2 { font-size:14px; text-transform:uppercase; letter-spacing:1.4px; color:var(--dim); margin: 38px 0 14px; font-weight:600; }
+  .grid { display:grid; grid-template-columns: 1fr 1fr; gap:14px; }
+  @media (max-width: 680px) { .grid { grid-template-columns: 1fr; } }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:18px 18px 14px; transition:border-color .15s; }
+  .card:hover { border-color:#2d4a7a; }
+  .card h3 { margin:0 0 6px; font-size:16px; }
+  .card h3 a { color:var(--accent); text-decoration:none; }
+  .card p { margin:0 0 12px; color:var(--dim); font-size:14px; }
+  .tags { display:flex; flex-wrap:wrap; gap:6px; }
+  .tag { font-size:11px; color:#9fb4d4; background:#0d1628; border:1px solid var(--line); border-radius:6px; padding:2px 8px; }
+  ul.principles { padding-left: 20px; color:var(--dim); }
+  ul.principles li { margin-bottom: 6px; }
+  footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line); color:#5f7391; font-size:13px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="avatar">KC</div>
+    <div>
+      <h1>Kekun Chen</h1>
+      <div class="tagline">Independent researcher · multimodal representation · sparse MoE · distributed systems</div>
+    </div>
+  </header>
+
+  <div class="badges">
+    <a class="badge" href="https://github.com/chenkekun?tab=repositories">4 repositories</a>
+    <a class="badge" href="https://github.com/chenkekun/OmniRep/actions">CI verified</a>
+    <a class="badge" href="https://github.com/chenkekun/OmniRep/blob/main/LICENSE">MIT License</a>
+    <a class="badge" href="https://github.com/chenkekun">GitHub profile</a>
+  </div>
+
+  <h2>Projects</h2>
+  <div class="grid">
+    <div class="card">
+      <h3><a href="https://github.com/chenkekun/OmniRep">OmniRep</a></h3>
+      <p>A unified discrete representation architecture for efficient long-sequence multimodal modeling. Numerical properties verified with NumPy alone and asserted by CI.</p>
+      <div class="tags"><span class="tag">Python</span><span class="tag">NumPy</span><span class="tag">multimodal</span><span class="tag">sparse MoE</span></div>
+    </div>
+    <div class="card">
+      <h3><a href="https://github.com/chenkekun/moe-serving-sim">moe-serving-sim</a></h3>
+      <p>Pure-Python simulator for MoE inference serving: cache-aware routing, layered prefill, incremental expert transfer, speculative prefill, PD disaggregation.</p>
+      <div class="tags"><span class="tag">Python</span><span class="tag">serving</span><span class="tag">scheduling</span><span class="tag">ablation</span></div>
+    </div>
+    <div class="card">
+      <h3><a href="https://github.com/chenkekun/multipath-transport">multipath-transport</a></h3>
+      <p>Zero-dependency Node.js building blocks for multi-device clusters: stable fingerprints, WAN liveness probing, speed-weighted multipath fragment transport.</p>
+      <div class="tags"><span class="tag">Node.js</span><span class="tag">networking</span><span class="tag">fault tolerance</span></div>
+    </div>
+    <div class="card">
+      <h3><a href="https://github.com/chenkekun/evolve-loop">evolve-loop</a></h3>
+      <p>Closed-loop framework for reproducible self-evaluation, agenda generation and rollback-safe iteration. Criteria are recomputed externally.</p>
+      <div class="tags"><span class="tag">Python</span><span class="tag">methodology</span><span class="tag">experiment tracking</span></div>
+    </div>
+  </div>
+
+  <h2>Working principles</h2>
+  <ul class="principles">
+    <li><strong>Claims must be checkable.</strong> Every published number is produced by a script in the repository and asserted in CI.</li>
+    <li><strong>Boundaries stated plainly.</strong> What is not verified, not trained, or not benchmarked is written down next to what is.</li>
+    <li><strong>No fabricated results.</strong> Unrun metrics are reported as pending, not estimated.</li>
+  </ul>
+
+  <footer>
+    <span>© 2026 Kekun Chen</span>
+    <span><a href="https://github.com/chenkekun">github.com/chenkekun</a></span>
+  </footer>
+</div>
+</body>
+</html>
