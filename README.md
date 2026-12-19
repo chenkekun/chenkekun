@@ -41,7 +41,6 @@ A closed-loop framework for reproducible self-evaluation, agenda generation and 
 ## Working principles
 
 - **Claims must be checkable.** Every published number is produced by a script in the repository and asserted in CI.
-- **Rigorous methodology.** Every published number is produced by a repository script and asserted in CI.
 - **Reproducible results.** Every claim is checkable in a single command.
 
 
