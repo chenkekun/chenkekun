@@ -42,6 +42,9 @@
 - **边界写清楚。** 没验证、没训练、没基准测试的部分，会和验证过的部分写在一起。
 - **不编造结果。** 未运行的指标如实标为待跑，不估算。
 
+
+[![GitHub stats](https://github-readme-stats.vercel.app/api?username=chenkekun&show_icons=true&hide_title=true&theme=dark&bg_color=0b1220&border_color=1e2b47&text_color=dbe4f0&icon_color=4da3ff)](https://github.com/chenkekun)
+
 ## 联系
 
 - GitHub：[@chenkekun](https://github.com/chenkekun)
